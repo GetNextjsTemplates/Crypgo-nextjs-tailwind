@@ -61,7 +61,7 @@ const CardSlider = () => {
         <p className='text-white font-medium'>
           Featured <span className='text-primary'>crypto coins</span>
         </p>
-        <h2 className='sm:text-40 text-30 text-white font-medium'>
+        <h2 className='sm:text-5xl text-3xl text-white font-medium'>
           Top crypto coins updates
         </h2>
       </div>
@@ -69,7 +69,7 @@ const CardSlider = () => {
       <Slider {...settings}>
         {pricedeta.map((item, index) => (
           <div key={index} className='pr-6'>
-            <div className='px-5 py-6 bg-dark_grey/80 rounded-xl'>
+            <div className='px-5 py-6 bg-white/5 rounded-xl'>
               <div className='flex flex-col items-center gap-5'>
                 <div className={`${item.background} ${item.padding} rounded-full`}>
                   <Image

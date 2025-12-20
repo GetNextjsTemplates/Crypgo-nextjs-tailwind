@@ -8,7 +8,7 @@ import Logo from '../Header/Logo'
 
 const Footer: FC = () => {
   return (
-    <footer className='pt-16 bg-darkmode'>
+    <footer className='pt-16 bg-background'>
       <div className='container px-4'>
         <div className='grid grid-cols-1 sm:grid-cols-11 lg:gap-20 md:gap-6 sm:gap-12 gap-6  pb-16'>
           <div className='lg:col-span-4 md:col-span-6 col-span-6 flex flex-col gap-6'>
@@ -77,7 +77,7 @@ const Footer: FC = () => {
             </div>
           </div>
         </div>
-        <p className='text-white/40 text-center py-8 border-t border-white/20'>Design & Develop by <Link className='hover:text-primary' href={"https://getnextjstemplates.com/"}>GetNextjsTemplates.com</Link></p>
+        <p className='text-white/40 text-center py-8 border-t border-white/10'>Design & Develop by <Link className='hover:text-primary' href={"https://getnextjstemplates.com/"}>GetNextjsTemplates.com</Link></p>
       </div>
     </footer>
   )

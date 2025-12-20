@@ -18,7 +18,7 @@ const Blog: React.FC = () => {
       <div className='container px-4'>
         <div className='flex items-baseline justify-between flex-wrap'>
           <h2
-            className='sm:mb-11 mb-3 text-36 font-bold text-midnight_text dark:text-white'
+            className='sm:mb-11 mb-3 text-36 font-bold text-foreground dark:text-white'
             data-aos='fade-right'
             data-aos-delay='200'
             data-aos-duration='1000'>
@@ -26,7 +26,7 @@ const Blog: React.FC = () => {
           </h2>
           <Link
             href='#'
-            className='flex items-center gap-3 text-17 text-midnight_text dark:text-white dark:hover:text-primary font-medium hover:text-primary sm:pb-0 pb-3'
+            className='flex items-center gap-3 text-17 text-foreground dark:text-white dark:hover:text-primary font-medium hover:text-primary sm:pb-0 pb-3'
             data-aos='fade-left'
             data-aos-delay='200'
             data-aos-duration='1000'>

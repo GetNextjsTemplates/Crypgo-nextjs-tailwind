@@ -2,7 +2,7 @@ export const QuickStart = () => {
   return (
     <div className='pb-10 md:scroll-m-[180px] scroll-m-28' id='start'>
       <h3 className=' text-white text-2xl font-semibold mt-8'>Quick Start</h3>
-      <div className='p-6 rounded-md border mt-6 border-dark_border/60'>
+      <div className='p-6 rounded-md border mt-6 border-border'>
         <h6 className='text-white text-lg font-medium'>1. Requirements</h6>
         <p className='text-base font-medium text-muted/60'>
           Before proceeding, you need to have the latest stable{' '}
@@ -18,7 +18,7 @@ export const QuickStart = () => {
           <li>npm js 10+</li>
         </ul>
       </div>
-      <div className='p-6 rounded-md border mt-6 border-dark_border/60'>
+      <div className='p-6 rounded-md border mt-6 border-border'>
         <h6 className='text-white text-lg font-medium'>2. Install</h6>
         <p className='text-base font-medium text-muted/60'>
           Open package folder and install its dependencies. We recommanded yarn
@@ -42,8 +42,17 @@ export const QuickStart = () => {
           </p>
           <p className='text-sm text-gray-400 mt-2'>yarn install</p>
         </div>
+        <h6 className='mt-8 mb-2 text-white text-dark font-medium text-base'>
+          2) Adding Shadcn UI Components:
+        </h6>
+        <p className='text-base font-medium text-muted/60 mb-4'>
+          You can add Shadcn components using the following command:
+        </p>
+        <div className='py-4 px-3 rounded-md bg-dark_grey'>
+          <p className='text-sm text-gray-400 font-mono'>npx shadcn@latest add [component-name]</p>
+        </div>
       </div>
-      <div className='p-6 rounded-md border mt-6 border-dark_border/60'>
+      <div className='p-6 rounded-md border mt-6 border-border'>
         <h6 className='text-white text-lg font-medium'>3. Start</h6>
         <p className='text-base font-medium text-muted/60 mb-4'>
           Once npm install is done now you an run the app.
@@ -67,7 +76,7 @@ export const QuickStart = () => {
           </p>
         </div>
       </div>
-      <div className='p-6 rounded-md border mt-6 border-dark_border/60'>
+      <div className='p-6 rounded-md border mt-6 border-border'>
         <h6 className='text-white text-lg font-medium'>
           4. Build / Deployment
         </h6>

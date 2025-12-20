@@ -9,10 +9,10 @@ const Upgrade = () => {
         <div className='grid lg:grid-cols-2 gap-10 items-center'>
           <div>
             <p className='text-white font-medium'>Crypgo <span className='text-primary'>upgrade</span></p>
-            <h2 className='text-white sm:text-40 text-30  font-medium mb-5'>
+            <h2 className='text-white sm:text-5xl text-3xl  font-medium mb-5'>
               Upgrade your crypto business
             </h2>
-            <p className='text-muted/60 text-18 mb-7'>
+            <p className='text-muted/60 text-lg mb-7'>
               Get faster, safer, more affordable cloud object storage with
               no centeral point of failure.
             </p>
@@ -28,7 +28,7 @@ const Upgrade = () => {
                     />
                   </div>
                   <div>
-                    <h4 className='text-18 text-muted/60'>{item.title}</h4>
+                    <h3 className='text-lg text-muted/60'>{item.title}</h3>
                   </div>
                 </div>
               ))}

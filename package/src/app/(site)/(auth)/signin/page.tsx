@@ -11,8 +11,9 @@ const SigninPage = () => {
   return (
     <>
       <Breadcrumb pageName="Sign In Page" />
-
-      <Signin />
+      <div className="max-w-2xl mx-auto">
+        <Signin />
+      </div>
     </>
   );
 };

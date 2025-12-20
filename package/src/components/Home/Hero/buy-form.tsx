@@ -81,16 +81,16 @@ const BuyCrypto = () => {
         <div className='mb-4 relative'>
           <div
             onClick={() => setIsDropdownOpen((prev) => !prev)}
-            className='cursor-pointer text-white bg-transparent border border-dark_border/60 rounded-md px-3 py-2 text-start'>
+            className='cursor-pointer text-white bg-transparent border border-border rounded-md px-3 py-2 text-start'>
             {formData.name}
           </div>
           {isDropdownOpen && (
-            <div className='absolute z-10 bg-dark border border-dark_border/60 mt-1 rounded-md w-full'>
+            <div className='absolute z-10 bg-dark border border-border mt-1 rounded-md w-full'>
               {cryptos.map((crypto) => (
                 <div
                   key={crypto.name}
                   onClick={() => handleDropdownSelect(crypto)}
-                  className='px-3 bg-dark_grey text-white hover:text-darkmode py-2 hover:bg-primary cursor-pointer'>
+                  className='px-3 bg-dark_grey text-white hover:text-background py-2 hover:bg-primary cursor-pointer'>
                   {crypto.name}
                 </div>
               ))}
@@ -102,7 +102,7 @@ const BuyCrypto = () => {
             id='crypto-price'
             type='text'
             name='price'
-            className='text-white bg-transparent border border-dark_border/60 rounded-md px-3 py-2 w-full focus:border-primary focus-visible:outline-0'
+            className='text-white bg-transparent border border-border rounded-md px-3 py-2 w-full focus:border-primary focus-visible:outline-0'
             value={`$${formData.price.toLocaleString()}`}
             disabled
             required
@@ -118,14 +118,14 @@ const BuyCrypto = () => {
             onChange={handleChange}
             min='0'
             required
-            className='text-white bg-transparent border border-dark_border/60 rounded-md px-3 py-2 w-full focus:border-primary focus-visible:outline-0'
+            className='text-white bg-transparent border border-border rounded-md px-3 py-2 w-full focus:border-primary focus-visible:outline-0'
           />
         </div>
         <div className='flex justify-between mb-4 text-white'>
           <p>Total Cost: </p>
           <p>${totalCost}</p>
         </div>
-        <button className='text-darkmode font-medium text-18 bg-primary w-full border border-primary rounded-lg py-3 hover:text-primary hover:bg-transparent'>
+        <button className='text-background font-medium text-lg bg-primary w-full border border-primary rounded-lg py-3 hover:text-primary hover:bg-transparent'>
           Buy
         </button>
       </form>

@@ -44,11 +44,10 @@ export const DocNavigation = () => {
             key={item.id}
             href={`#${item.hash}`}
             onClick={() => getNavItem(item.hash)}
-            className={`py-2.5 hover:bg-primary/20 hover:text-primary dark:hover:text-primary xl:min-w-60 lg:min-w-52 min-w-full px-4 rounded-md text-base font-medium  ${
-              item.hash === navItem
-                ? 'bg-primary text-darkmode'
+            className={`py-2.5 hover:bg-primary/20 hover:text-primary dark:hover:text-primary xl:min-w-60 lg:min-w-52 min-w-full px-4 rounded-md text-base font-medium  ${item.hash === navItem
+                ? 'bg-primary text-background'
                 : 'text-muted/60'
-            }`}>
+              }`}>
             {item.navItem}
           </Link>
         )

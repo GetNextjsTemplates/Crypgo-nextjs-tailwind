@@ -29,11 +29,11 @@ const Portfolio = () => {
               <p className='text-white font-medium'>
                 Crypto landing page <span className='text-primary'>template</span>
               </p>
-              <h2 className='text-white sm:text-40 text-30 mb-4 font-medium'>
+              <h2 className='text-white sm:text-5xl text-3xl mb-4 font-medium'>
                 Create your cryptocurrency portfolio today
               </h2>
             </div>
-            <p className='text-muted/60 text-18'>
+            <p className='text-muted/60 text-lg'>
               Coinbase has a variety of features that make it the best place
               to start trading.
             </p>
@@ -41,7 +41,7 @@ const Portfolio = () => {
             <table className='w-full sm:w-[80%] mt-10'>
               <tbody>
                 {portfolioData.map((item, index) => (
-                  <tr key={index} className='border-b border-dark_border/10'>
+                  <tr key={index} className='border-b border-border'>
                     <td className='py-5'>
                       <div className='bg-primary/20 p-3 rounded-full w-fit'>
                         <Image
@@ -53,9 +53,9 @@ const Portfolio = () => {
                       </div>
                     </td>
                     <td className='py-5'>
-                      <h4 className='text-muted text-xl ml-5'>
+                      <h3 className='text-muted text-xl ml-5'>
                         {item.title}
-                      </h4>
+                      </h3>
                     </td>
                   </tr>
                 ))}

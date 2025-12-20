@@ -2,7 +2,7 @@ export const ColorConfiguration = () => {
   return (
     <>
       <h3 className=' text-xl font-semibold mt-8 text-white'>Colors</h3>
-      <div className='p-6 rounded-md border mt-4 border-dark_border/60'>
+      <div className='p-6 rounded-md border mt-4 border-border'>
         <p className='text-base font-medium text-muted/60'>
           <span className='font-semibold text-lg text-white'>
             1. Override Colors
@@ -12,29 +12,17 @@ export const ColorConfiguration = () => {
         </p>
         <div className='py-4 px-5 rounded-md bg-dark_grey mt-8'>
           <p className='text-sm text-gray-400 flex flex-col gap-2'>
-            <span>--color-primary: #99e39e;</span>
-            <span>--color-secondary: #1dc8cd;</span>
-            <span>--color-midnight_text: #263238;</span>
-            <span>--color-muted: #d8dbdb;</span>
-            <span>--color-error: #cf3127;</span>
-            <span>--color-warning: #f7931a;</span>
-            <span>--color-light_grey: #505050;</span>
-            <span>--color-grey: #f5f7fa;</span>
-            <span>--color-dark_grey: #1e2229;</span>
-            <span>--color-border: #e1e1e1;</span>
-            <span>--color-success: #3cd278;</span>
-            <span>--color-section: #737373;</span>
-            <span>--color-darkmode: #000510;</span>
-            <span>--color-darklight: #0c372a;</span>
-            <span>--color-dark_border: #959595;</span>
-            <span>--color-tealGreen: #477e70;</span>
-            <span>--color-charcoalGray: #666c78;</span>
-            <span>--color-deepSlate: #282c36;</span>
-            <span>--color-slateGray: #2f3543;</span>
+            <span>--primary: oklch(84.972% 0.12016 146.073);</span>
+            <span>--secondary: oklch(75.768% 0.125 198.173);</span>
+            <span>--foreground: #263238;</span>
+            <span>--muted: oklch(88.911% 0.00329 198.79);</span>
+            <span>--destructive: oklch(56.165% 0.19591 28.745);</span>
+            <span>--background: oklch(100% 0.00011 271.152);</span>
+            <span>--border: oklch(100% 0.00011 271.152 / 0.102);</span>
           </p>
         </div>
       </div>
-      <div className='p-6 rounded-md border mt-4 border-dark_border/60'>
+      <div className='p-6 rounded-md border mt-4 border-border'>
         <p className='text-base font-medium text-muted/60'>
           <span className='font-semibold text-lg text-white'>
             2. Override Theme Colors
@@ -44,8 +32,8 @@ export const ColorConfiguration = () => {
         </p>
         <div className='py-4 px-5 rounded-md bg-dark_grey mt-8'>
           <p className='text-sm text-gray-400 flex flex-col gap-2'>
-            <span>--color-primary: #99e39e;</span>
-            <span>--color-secondary: #1dc8cd;</span>
+            <span>--primary: oklch(84.972% 0.12016 146.073);</span>
+            <span>--secondary: oklch(75.768% 0.125 198.173);</span>
           </p>
         </div>
       </div>

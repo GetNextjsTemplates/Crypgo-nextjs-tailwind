@@ -20,7 +20,7 @@ const GlobalReach = () => {
                                     {item.count == 247 ? "24/7" : inView ? <CountUp start={0} end={item.count} duration={3} /> : "0"}
                                     {item.postfix && item.postfix}
                                 </h3>
-                                <p className='dark:text-white/80'>{item.title}</p>
+                                <p className='text-white/80'>{item.title}</p>
                             </div>
                         )
                     })}

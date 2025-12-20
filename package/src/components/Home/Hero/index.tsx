@@ -65,16 +65,16 @@ const Hero = () => {
                   <span className='text-primary font-medium'>Future of crypto trading</span>
                 </div>
               </div>
-              <h1 className='font-medium xl:text-[72px] lg:text-6xl md:text-54 sm:text-5xl text-4xl md:text-start text-center text-white'>
+              <h1 className='font-medium xl:text-[72px] md:text-6xl sm:text-5xl text-4xl md:text-start text-center text-white'>
                 Fast and Secure Cryptocurrency Exchange
               </h1>
               <p className='text-white'>Trade cryptocurrencies with ease, security, and advanced features on our cutting-edge platform.</p>
             </div>
             <div className='flex items-center md:justify-start justify-center gap-8'>
               <Link href={"/#work"}
-                className='bg-primary hover:bg-primary/80 flex items-center gap-2 border border-primary rounded-lg font-semibold text-darkmode py-3 px-7 cursor-pointer'>
+                className='bg-primary hover:bg-primary/80 flex items-center gap-2 border border-primary rounded-lg font-semibold text-background py-3 px-7 cursor-pointer'>
                 Explore More
-                <Image src={"/images/icons/icon-arrow.svg"} alt='arrow-icon' width={20} height={20}/>
+                <Image src={"/images/icons/icon-arrow.svg"} alt='arrow-icon' width={20} height={20} />
               </Link>
             </div>
           </motion.div>
@@ -92,8 +92,8 @@ const Hero = () => {
             </div>
           </motion.div>
         </div>
-        <BrandLogo/>
-        <CardSlider/>
+        <BrandLogo />
+        <CardSlider />
       </div>
 
       {/* Modals for Buy and Sell */}

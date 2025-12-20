@@ -49,15 +49,12 @@ const Signin = () => {
       <div className='mb-10 text-center mx-auto inline-block max-w-[160px]'>
         <Logo />
       </div>
-
       <SocialSignIn />
-
-      <span className="z-1 relative my-8 block text-center before:content-[''] before:absolute before:h-px before:w-40% before:bg-dark_border/60 before:left-0 before:top-3 after:content-[''] after:absolute after:h-px after:w-40% after:bg-dark_border/60 after:top-3 after:right-0">
+      <span className="z-1 relative my-8 block text-center before:content-[''] before:absolute before:h-px before:w-40% before:bg-border before:left-0 before:top-3 after:content-[''] after:absolute after:h-px after:w-40% after:bg-border after:top-3 after:right-0">
         <span className='text-body-secondary relative z-10 inline-block px-3 text-base text-white'>
           OR
         </span>
       </span>
-
       <form onSubmit={(e) => e.preventDefault()}>
         <div className='mb-[22px]'>
           <input
@@ -66,7 +63,7 @@ const Signin = () => {
             onChange={(e) =>
               setLoginData({ ...loginData, email: e.target.value })
             }
-            className='w-full rounded-md border border-dark_border/60 border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
+            className='w-full rounded-md border border-border border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
           />
         </div>
         <div className='mb-[22px]'>
@@ -76,25 +73,24 @@ const Signin = () => {
             onChange={(e) =>
               setLoginData({ ...loginData, password: e.target.value })
             }
-            className='w-full rounded-md border border-dark_border/60 border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
+            className='w-full rounded-md border border-border border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
           />
         </div>
         <div className='mb-9'>
           <button
             onClick={loginUser}
             type='submit'
-            className='bg-primary w-full py-3 rounded-lg text-18 font-medium border border-primary hover:text-primary hover:bg-transparent'>
+            className='bg-primary w-full py-3 rounded-lg text-lg font-medium border border-primary hover:text-primary hover:bg-transparent'>
             Sign In {loading && <Loader />}
           </button>
         </div>
       </form>
-
       <Link
         href='/forgot-password'
-        className='mb-2 inline-block text-base text-dark hover:text-primary text-white dark:hover:text-primary'>
+        className='mb-2 inline-block text-base text-dark hover:text-primary text-white dark:hover:text-primary text-center'>
         Forgot Password?
       </Link>
-      <p className='text-body-secondary text-white text-base'>
+      <p className='text-body-secondary text-white text-base text-center'>
         Not a member yet?{' '}
         <Link href='/' className='text-primary hover:underline'>
           Sign Up

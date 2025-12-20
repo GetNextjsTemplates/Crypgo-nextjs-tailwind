@@ -25,7 +25,7 @@ const TimeLine = () => {
               <p className='text-white font-medium'>
                 We deliver <span className='text-primary'>best solution</span>
               </p>
-              <h2 className='text-white sm:text-40 text-30 font-medium lg:w-80% mx-auto mb-20'>
+              <h2 className='text-white sm:text-5xl text-3xl font-medium lg:w-80% mx-auto mb-20'>
                 One application with multiple options to give you freedom of buying & selling
               </h2>
             </div>
@@ -46,12 +46,12 @@ const TimeLine = () => {
               </div>
               <div className='absolute lg::top-40 top-36 lg:left-0 -left-20 w-72 flex items-center gap-6'>
                 <div className='text-right'>
-                  <h5 className='text-muted text-28 mb-3'>Planning</h5>
-                  <p className='text-18 text-muted/60'>
+                  <h3 className='text-muted text-2xl mb-3'>Planning</h3>
+                  <p className='text-lg text-muted/60'>
                     Map the crypto projects scope with framer template
                   </p>
                 </div>
-                <div className='bg-light_grey/45 backdrop-blur-xs px-6 py-2 h-fit rounded-full'>
+                <div className='bg-primary/15 backdrop-blur-xs px-6 py-2 h-fit rounded-full'>
                   <Image
                     src='/images/solution/solution-icon-1.svg'
                     alt='Planning'
@@ -62,7 +62,7 @@ const TimeLine = () => {
                 </div>
               </div>
               <div className='absolute lg:top-40 top-36 lg:right-0 -right-20 w-72 flex items-center gap-6'>
-                <div className='bg-light_grey/45 backdrop-blur-xs p-6 h-fit rounded-full'>
+                <div className='bg-primary/15 backdrop-blur-xs p-6 h-fit rounded-full'>
                   <Image
                     src='/images/solution/solution-icon-2.svg'
                     alt='Refinement'
@@ -71,20 +71,20 @@ const TimeLine = () => {
                   />
                 </div>
                 <div className='text-left'>
-                  <h5 className='text-muted text-28 mb-3'>Refinement</h5>
-                  <p className='text-18 text-muted/60'>
+                  <h3 className='text-muted text-2xl mb-3'>Refinement</h3>
+                  <p className='text-lg text-muted/60'>
                   Refine & improve your crypto landing page
                   </p>
                 </div>
               </div>
               <div className='absolute lg:bottom-48 bottom-36 lg:left-0 -left-20 w-72 flex items-center gap-6'>
                 <div className='text-right'>
-                  <h5 className='text-muted text-28 mb-3'>Prototype</h5>
-                  <p className='text-18 text-muted/60'>
+                  <h3 className='text-muted text-2xl mb-3'>Prototype</h3>
+                  <p className='text-lg text-muted/60'>
                   Build crypto website test for your product
                   </p>
                 </div>
-                <div className='bg-light_grey/45 backdrop-blur-xs px-6 py-2 h-fit rounded-full'>
+                <div className='bg-primary/15 backdrop-blur-xs px-6 py-2 h-fit rounded-full'>
                   <Image
                     src='/images/solution/solution-icon-3.svg'
                     alt='Prototype'
@@ -95,7 +95,7 @@ const TimeLine = () => {
                 </div>
               </div>
               <div className='absolute lg:bottom-48 bottom-36 lg:right-0 -right-20 w-72 flex items-center gap-6'>
-                <div className='bg-light_grey/45 backdrop-blur-xs px-6 py-2 h-fit rounded-full'>
+                <div className='bg-primary/15 backdrop-blur-xs px-6 py-2 h-fit rounded-full'>
                   <Image
                     src='/images/solution/solution-icon-4.svg'
                     alt='Scale and support'
@@ -105,10 +105,10 @@ const TimeLine = () => {
                   />
                 </div>
                 <div className='text-left'>
-                  <h5 className='text-muted text-nowrap text-28 mb-3'>
+                  <h3 className='text-muted text-nowrap text-2xl mb-3'>
                     Support
-                  </h5>
-                  <p className='text-18 text-muted/60'>
+                  </h3>
+                  <p className='text-lg text-muted/60'>
                   Deploy product live and ensure expert support
                   </p>
                 </div>
@@ -117,7 +117,7 @@ const TimeLine = () => {
             <div className='grid sm:grid-cols-2 gap-8 md:hidden'>
               {timelineData.map((item, index) => (
                 <div key={index} className='flex items-center gap-6'>
-                  <div className='bg-light_grey/45 p-6 rounded-full'>
+                  <div className='bg-primary/15 p-6 rounded-full'>
                     <Image
                       src={item.icon}
                       alt={item.title}
@@ -126,8 +126,8 @@ const TimeLine = () => {
                     />
                   </div>
                   <div className='text-start'>
-                    <h4 className='text-28 text-muted mb-2'>{item.title}</h4>
-                    <p className='text-muted/60 text-18'>{item.text}</p>
+                    <h4 className='text-2xl text-muted mb-2'>{item.title}</h4>
+                    <p className='text-muted/60 text-lg'>{item.text}</p>
                   </div>
                 </div>
               ))}

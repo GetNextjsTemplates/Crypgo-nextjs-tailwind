@@ -11,13 +11,13 @@ export const Introduction = () => {
       id: '1',
       packageName: 'NextJs',
       img: '/images/documentation/Categories=Nextjs.svg',
-      version: '15.0.3',
+      version: '16.1.0',
     },
     {
       id: '2',
       packageName: 'React',
       img: '/images/documentation/Categories=React.svg',
-      version: '18.3.1',
+      version: '19.2.3',
     },
     {
       id: '3',
@@ -29,13 +29,13 @@ export const Introduction = () => {
       id: '4',
       packageName: 'NextAuth',
       img: '/images/documentation/nextauth.png',
-      version: '4.24.7',
+      version: '4.24.11',
     },
     {
       id: '5',
       packageName: 'Typescript',
       img: '/images/documentation/Categories=Typescript.svg',
-      version: '5.6.3',
+      version: '5+',
     },
   ]
   return (
@@ -58,13 +58,13 @@ export const Introduction = () => {
           </button>
         </div>
 
-        <div className='w-full flex justify-between lg:gap-0 gap-6 lg:flex-nowrap flex-wrap p-6 rounded-md border border-dark_border/60'>
+        <div className='w-full flex justify-between lg:gap-0 gap-6 lg:flex-nowrap flex-wrap p-6 rounded-md border border-border'>
           {PackageVersions &&
             PackageVersions.map((item) => {
               return (
                 <div
                   key={item.id}
-                  className='lg:w-1/5 md:w-full text-center lg:border-b-0 border-b lg:border-e lg:last:border-e-0 last:border-b-0 border-dark_border/60'>
+                  className='lg:w-1/5 md:w-full text-center lg:border-b-0 border-b lg:border-e lg:last:border-e-0 last:border-b-0 border-border'>
                   <Image
                     src={item.img}
                     width={64}
@@ -100,7 +100,7 @@ export const Introduction = () => {
         className={`lg:hidden block fixed top-0 right-0 h-full w-full bg-white dark:bg-dark shadow-lg transform transition-transform duration-300 max-w-xs ${docNavbarOpen ? 'translate-x-0' : 'translate-x-full'
           } z-50`}>
         <div className='flex items-center justify-between p-4'>
-          <h2 className='text-lg font-bold text-midnight_text dark:text-white'>
+          <h2 className='text-lg font-bold text-foreground dark:text-white'>
             Docs Menu
           </h2>
           <button

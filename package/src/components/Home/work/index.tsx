@@ -45,14 +45,14 @@ const Work = () => {
               <p className="text-white font-medium">
                 Why choose <span className='text-primary'>crypto</span>
               </p>
-              <h2 className='sm:text-40 text-30 text-white lg:w-full md:w-70% font-medium'>
+              <h2 className='sm:text-5xl text-3xl text-white lg:w-full md:w-70% font-medium'>
                 Features of the crypto framer mobile application
               </h2>
             </div>
             <div className='grid md:grid-cols-2 gap-7 mt-11'>
               {services.map((service, index) => (
                 <div key={index} className='flex items-center gap-5'>
-                  <div className='p-3 bg-light_grey/30 rounded-full'>
+                  <div className='p-3 bg-primary/15 rounded-full'>
                     <Image
                       src={service.icon}
                       alt={`${service.text} icon`}

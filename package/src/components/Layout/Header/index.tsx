@@ -10,6 +10,7 @@ import MobileHeaderLink from '../Header/Navigation/MobileHeaderLink'
 import Signin from '@/components/Auth/SignIn'
 import SignUp from '@/components/Auth/SignUp'
 import { useTheme } from 'next-themes'
+import { Dialog, DialogTrigger, DialogContent } from '@/components/ui/dialog'
 import { Icon } from '@iconify/react/dist/iconify.js'
 
 const Header: React.FC = () => {
@@ -71,7 +72,7 @@ const Header: React.FC = () => {
 
   return (
     <header
-      className={`fixed top-0 z-40 w-full pb-5 transition-all duration-300 ${sticky ? ' shadow-lg bg-darkmode pt-5' : 'shadow-none pt-7'
+      className={`fixed top-0 z-40 w-full pb-5 transition-all duration-300 ${sticky ? ' shadow-lg bg-background pt-5' : 'shadow-none pt-7'
         }`}>
       <div className='lg:py-0 py-2'>
         <div className='container px-4 flex items-center justify-between'>
@@ -81,9 +82,24 @@ const Header: React.FC = () => {
               <HeaderLink key={index} item={item} />
             ))}
           </nav>
-          <Link href={"https://calendly.com/"} className='hidden lg:block text-black bg-primary/100 border border-primary hover:bg-primary/80 rounded-lg font-semibold py-2.5 px-5 z-50'>
-            Book a call
-          </Link>
+          <div className='sm:flex hidden gap-4'>
+            <Dialog>
+              <DialogTrigger className='bg-transparent border border-primary text-primary px-4 py-2 rounded-lg hover:bg-primary hover:text-white'>
+                Sign In
+              </DialogTrigger>
+              <DialogContent className='bg-[#0d121c]'>
+                <Signin />
+              </DialogContent>
+            </Dialog>
+            <Dialog>
+              <DialogTrigger className='bg-primary text-white px-4 py-2 rounded-lg hover:bg-transparent hover:text-primary border border-primary'>
+                Sign Up
+              </DialogTrigger>
+              <DialogContent className='bg-[#0d121c]'>
+                <SignUp />
+              </DialogContent>
+            </Dialog>
+          </div>
           <button
             onClick={() => setNavbarOpen(!navbarOpen)}
             className='block lg:hidden p-2 rounded-lg'
@@ -98,10 +114,10 @@ const Header: React.FC = () => {
         )}
         <div
           ref={mobileMenuRef}
-          className={`lg:hidden fixed top-0 right-0 h-full w-full bg-darkmode shadow-lg transform transition-transform duration-300 max-w-xs ${navbarOpen ? 'translate-x-0' : 'translate-x-full'
+          className={`lg:hidden fixed top-0 right-0 h-full w-full bg-background shadow-lg transform transition-transform duration-300 max-w-xs ${navbarOpen ? 'translate-x-0' : 'translate-x-full'
             } z-50`}>
           <div className='flex items-center justify-between p-4'>
-            <h2 className='text-lg font-bold text-midnight_text dark:text-midnight_text'>
+            <h2 className='text-lg font-bold text-foreground dark:text-foreground'>
               <Logo />
             </h2>
 

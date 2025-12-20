@@ -42,15 +42,12 @@ const SignUp = () => {
       <div className='mb-10 text-center mx-auto inline-block max-w-[160px]'>
         <Logo />
       </div>
-
       <SocialSignUp />
-
-      <span className="z-1 relative my-8 block text-center before:content-[''] before:absolute before:h-px before:w-40% before:bg-dark_border/60 before:left-0 before:top-3 after:content-[''] after:absolute after:h-px after:w-40% after:bg-dark_border/60 after:top-3 after:right-0">
+      <span className="z-1 relative my-8 block text-center before:content-[''] before:absolute before:h-px before:w-40% before:bg-border before:left-0 before:top-3 after:content-[''] after:absolute after:h-px after:w-40% after:bg-border after:top-3 after:right-0">
         <span className='text-body-secondary relative z-10 inline-block px-3 text-base text-white'>
           OR
         </span>
       </span>
-
       <form onSubmit={handleSubmit}>
         <div className='mb-[22px]'>
           <input
@@ -58,7 +55,7 @@ const SignUp = () => {
             placeholder='Name'
             name='name'
             required
-            className='w-full rounded-md border border-dark_border/60 border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
+            className='w-full rounded-md border border-border border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
           />
         </div>
         <div className='mb-[22px]'>
@@ -67,7 +64,7 @@ const SignUp = () => {
             placeholder='Email'
             name='email'
             required
-            className='w-full rounded-md border border-dark_border/60 border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
+            className='w-full rounded-md border border-border border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
           />
         </div>
         <div className='mb-[22px]'>
@@ -76,19 +73,18 @@ const SignUp = () => {
             placeholder='Password'
             name='password'
             required
-            className='w-full rounded-md border border-dark_border/60 border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
+            className='w-full rounded-md border border-border border-solid bg-transparent px-5 py-3 text-base text-dark outline-hidden transition placeholder:text-grey focus:border-primary focus-visible:shadow-none text-white dark:focus:border-primary'
           />
         </div>
         <div className='mb-9'>
           <button
             type='submit'
-            className='flex w-full items-center text-18 font-medium justify-center rounded-md bg-primary px-5 py-3 text-darkmode transition duration-300 ease-in-out hover:bg-transparent hover:text-primary border-primary border '>
+            className='flex w-full items-center text-lg font-medium justify-center rounded-md bg-primary px-5 py-3 text-background transition duration-300 ease-in-out hover:bg-transparent hover:text-primary border-primary border '>
             Sign Up {loading && <Loader />}
           </button>
         </div>
       </form>
-
-      <p className='text-body-secondary mb-4 text-white text-base'>
+      <p className='text-body-secondary mb-4 text-white text-base max-w-2xs mx-auto text-center'>
         By creating an account you are agree with our{' '}
         <a href='/#' className='text-primary hover:underline'>
           Privacy
@@ -98,8 +94,7 @@ const SignUp = () => {
           Policy
         </a>
       </p>
-
-      <p className='text-body-secondary text-white text-base'>
+      <p className='text-body-secondary text-white text-base text-center'>
         Already have an account?
         <Link href='/' className='pl-2 text-primary hover:underline'>
           Sign In
