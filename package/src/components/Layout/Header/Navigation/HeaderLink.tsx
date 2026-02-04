@@ -1,10 +1,14 @@
 "use client";
-import { useState } from "react";
 import Link from "next/link";
 import { HeaderItem } from "../../../../types/menu";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
-const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
+const HeaderLink: React.FC<{
+  item: HeaderItem;
+  activeHash: string;
+  setActiveHash: (hash: string) => void;
+}> = ({ item, activeHash, setActiveHash }) => {
   const [submenuOpen, setSubmenuOpen] = useState(false);
   const path = usePathname();
   const handleMouseEnter = () => {
@@ -16,6 +20,26 @@ const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
     setSubmenuOpen(false);
   };
 
+  useEffect(() => {
+    setActiveHash(window.location.hash);
+  }, [path, setActiveHash]);
+
+  const handleLinkClick = (href: string) => {
+    if (href.includes("#")) {
+      const hash = "#" + href.split("#")[1];
+      setActiveHash(hash);
+    } else {
+      setActiveHash("");
+    }
+  };
+
+  const isActive = (href: string) => {
+    if (href.startsWith("/#")) {
+      return path === "/" && activeHash === href.replace("/", "");
+    }
+    return path === href;
+  };
+
   return (
     <div
       className="relative"
@@ -24,8 +48,9 @@ const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
     >
       <Link
         href={item.href}
-        className={`text-17 flex font-medium hover:text-primary capitalized  ${
-          path === item.href ? "text-primary " : " text-muted "
+        onClick={() => handleLinkClick(item.href)}
+        className={`text-17 relative flex font-medium transition-all duration-300 hover:text-primary capitalized ${
+          isActive(item.href) ? "text-primary" : "text-muted"
         }`}
       >
         {item.label}
@@ -57,10 +82,10 @@ const HeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
             <Link
               key={index}
               href={subItem.href}
-              className={`block px-4 py-2   ${
-                path === subItem.href
-                  ? "bg-primary text-white"
-                  : "text-black dark:text-white hover:bg-primary"
+              className={`block px-4 py-2 transition-all duration-300 ${
+                isActive(subItem.href)
+                  ? "bg-primary/10 text-primary"
+                  : "text-black dark:text-white hover:bg-primary/10 hover:text-primary"
               }`}
             >
               {subItem.label}

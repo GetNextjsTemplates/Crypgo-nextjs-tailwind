@@ -34,6 +34,15 @@ export const QuickStart = () => {
           <p className='text-sm text-gray-400 mt-2'>npm install</p>
         </div>
         <h6 className='mt-4 mb-2 text-white text-dark font-medium text-base'>
+          1) Install with pnpm:
+        </h6>
+        <div className='py-4 px-3 rounded-md bg-dark_grey'>
+          <p className='text-sm text-gray-400'>
+            <span className='text-yellow-500'>cd</span> project-folder
+          </p>
+          <p className='text-sm text-gray-400 mt-2'>pnpm install</p>
+        </div>
+        <h6 className='mt-4 mb-2 text-white text-dark font-medium text-base'>
           1) Install with yarn:
         </h6>
         <div className='py-4 px-3 rounded-md bg-dark_grey'>
@@ -59,7 +68,7 @@ export const QuickStart = () => {
         </p>
 
         <div className='py-4 px-3 rounded-md bg-dark_grey'>
-          <p className='text-sm text-gray-400'>npm run dev or yarn run dev</p>
+          <p className='text-sm text-gray-400'>npm run dev, pnpm dev or yarn run dev</p>
         </div>
         <p className='text-base font-medium text-muted/60 my-4'>
           This command will start a local webserver{' '}
@@ -85,7 +94,7 @@ export const QuickStart = () => {
         </p>
 
         <div className='py-4 px-3 rounded-md bg-dark_grey'>
-          <p className='text-sm text-gray-400'>npm run build or yarn build</p>
+          <p className='text-sm text-gray-400'>npm run build, pnpm build or yarn build</p>
         </div>
         <p className='text-base font-medium text-muted/60 mt-6'>
           Finally, Your webiste is ready to be deployed.🥳

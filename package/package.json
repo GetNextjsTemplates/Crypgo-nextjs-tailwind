@@ -9,9 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@base-ui/react": "^1.1.0",
     "@iconify/icons-ion": "^1.2.10",
     "@iconify/react": "^5.2.1",
-    "@radix-ui/react-dialog": "^1.1.15",
     "aos": "^2.3.4",
     "axios": "^1.8.4",
     "class-variance-authority": "^0.7.1",
@@ -20,7 +20,7 @@
     "framer-motion": "^12.6.3",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.562.0",
-    "next": "^16.1.0",
+    "next": "^16.1.6",
     "next-auth": "^4.24.11",
     "next-themes": "^0.4.6",
     "react": "^19.2.3",
@@ -32,6 +32,7 @@
     "react-slick": "^0.30.3",
     "remark": "^15.0.1",
     "remark-html": "^16.0.1",
+    "shadcn": "^3.8.2",
     "slick-carousel": "^1.8.1",
     "tailwind-merge": "^3.4.0"
   },

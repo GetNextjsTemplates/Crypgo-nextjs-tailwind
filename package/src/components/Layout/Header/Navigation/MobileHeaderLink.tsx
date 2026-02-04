@@ -1,20 +1,57 @@
-import { useState } from "react";
+"use client";
+
 import Link from "next/link";
 import { HeaderItem } from "../../../../types/menu";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 
-const MobileHeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
+const MobileHeaderLink: React.FC<{
+  item: HeaderItem;
+  activeHash: string;
+  setActiveHash: (hash: string) => void;
+  onClick?: () => void;
+}> = ({ item, activeHash, setActiveHash, onClick }) => {
   const [submenuOpen, setSubmenuOpen] = useState(false);
 
   const handleToggle = () => {
     setSubmenuOpen(!submenuOpen);
   };
 
+  const path = usePathname();
+
+  useEffect(() => {
+    setActiveHash(window.location.hash);
+  }, [path, setActiveHash]);
+
+  const handleLinkClick = (href: string) => {
+    if (item.submenu) {
+      handleToggle();
+      return;
+    }
+    if (href.includes("#")) {
+      const hash = "#" + href.split("#")[1];
+      setActiveHash(hash);
+    } else {
+      setActiveHash("");
+    }
+    if (onClick) onClick();
+  };
+
+  const isActive = (href: string) => {
+    if (href.startsWith("/#")) {
+      return path === "/" && activeHash === href.replace("/", "");
+    }
+    return path === href;
+  };
+
   return (
     <div className="relative w-full">
       <Link
         href={item.href}
-        onClick={item.submenu ? handleToggle : undefined}
-        className="flex items-center justify-between w-full py-2 text-muted focus:outline-hidden"
+        onClick={() => handleLinkClick(item.href)}
+        className={`text-base flex items-center justify-between w-fit py-2 transition-all duration-300 focus:outline-hidden hover:text-primary ${
+          isActive(item.href) ? "text-primary font-semibold" : "text-muted"
+        }`}
       >
         {item.label}
         {item.submenu && (
@@ -36,12 +73,17 @@ const MobileHeaderLink: React.FC<{ item: HeaderItem }> = ({ item }) => {
         )}
       </Link>
       {submenuOpen && item.submenu && (
-        <div className="bg-white p-2 w-full">
+        <div className="bg-primary/5 p-2 w-full rounded-lg mt-1 space-y-1">
           {item.submenu.map((subItem, index) => (
             <Link
               key={index}
               href={subItem.href}
-              className="block py-2 text-gray-500 hover:bg-gray-200"
+              onClick={() => handleLinkClick(subItem.href)}
+              className={`block py-2 px-4 rounded-md transition-all duration-300 ${
+                isActive(subItem.href)
+                  ? "bg-primary/10 text-primary font-medium"
+                  : "text-muted hover:bg-primary/10 hover:text-primary"
+              }`}
             >
               {subItem.label}
             </Link>

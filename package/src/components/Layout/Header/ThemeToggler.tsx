@@ -1,13 +1,16 @@
-'use client'
+"use client";
 import { useTheme } from "next-themes";
+import { Button } from "@/components/ui/button";
 
 const ThemeToggler = () => {
   const { theme, setTheme } = useTheme();
   return (
-    <button
+    <Button
+      variant="ghost"
+      size="icon"
       aria-label="theme toggler"
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="text-body-color flex h-8 w-8 items-center justify-center duration-300 dark:text-white"
+      className="text-body-color flex items-center justify-center duration-300 dark:text-white ring-0 focus-visible:ring-0 shadow-none h-auto w-auto p-1"
     >
       <span>
         <svg
@@ -26,7 +29,7 @@ const ThemeToggler = () => {
           </g>
         </svg>
       </span>
-    </button>
+    </Button>
   );
 };
 
