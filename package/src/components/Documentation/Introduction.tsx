@@ -11,7 +11,7 @@ export const Introduction = () => {
       id: '1',
       packageName: 'NextJs',
       img: '/images/documentation/Categories=Nextjs.svg',
-      version: '16.1.0',
+      version: '16.1.6',
     },
     {
       id: '2',
