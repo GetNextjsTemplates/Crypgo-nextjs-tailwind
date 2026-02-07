@@ -99,16 +99,6 @@ const Footer: FC = () => {
             </div>
           </div>
         </div>
-        <Separator className="bg-white/10" />
-        <p className="text-white/40 text-center py-8">
-          Design & Develop by{" "}
-          <Link
-            className="hover:text-primary"
-            href={"https://getnextjstemplates.com/"}
-          >
-            GetNextjsTemplates.com
-          </Link>
-        </p>
       </div>
     </footer>
   );
