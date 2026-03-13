@@ -1,12 +1,10 @@
 "use client";
-import { signIn } from "next-auth/react";
+
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import toast from "react-hot-toast";
 import SocialSignIn from "../SocialSignIn";
 import Logo from "@/components/Layout/Header/Logo";
-import Loader from "@/components/Common/Loader";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
@@ -18,33 +16,6 @@ const Signin = () => {
     password: "",
     checkboxToggle: false,
   });
-  const [loading, setLoading] = useState(false);
-
-  const loginUser = (e: any) => {
-    e.preventDefault();
-
-    setLoading(true);
-    signIn("credentials", { ...loginData, redirect: false })
-      .then((callback) => {
-        if (callback?.error) {
-          toast.error(callback?.error);
-          console.log(callback?.error);
-          setLoading(false);
-          return;
-        }
-
-        if (callback?.ok && !callback?.error) {
-          toast.success("Login successful");
-          setLoading(false);
-          router.push("/");
-        }
-      })
-      .catch((err) => {
-        setLoading(false);
-        console.log(err.message);
-        toast.error(err.message);
-      });
-  };
 
   return (
     <>
@@ -57,7 +28,7 @@ const Signin = () => {
           OR
         </span>
       </span>
-      <form onSubmit={(e) => e.preventDefault()}>
+      <form>
         <div className="mb-[22px]">
           <Input
             type="email"
@@ -80,16 +51,14 @@ const Signin = () => {
         </div>
         <div className="mb-9">
           <Button
-            onClick={loginUser}
-            type="submit"
             className="bg-primary text-background w-full py-6 rounded-lg text-lg font-medium border border-primary hover:text-primary hover:bg-transparent transition-all duration-300"
           >
-            Sign In {loading && <Loader />}
+            Sign In
           </Button>
         </div>
       </form>
       <Link
-        href="/forgot-password"
+        href="/"
         className="mb-2 inline-block text-base text-dark hover:text-primary text-white dark:hover:text-primary text-center"
       >
         Forgot Password?

@@ -1,14 +1,10 @@
-import { signIn } from "next-auth/react";
 import { Button } from "@/components/ui/button";
 
 const SocialSignUp = () => {
   return (
     <>
       <div className="flex gap-4 w-full">
-        <Button
-          onClick={() => signIn("google")}
-          className="flex-1 shrink gap-2.5 rounded-lg p-3.5 hover:bg-white/10 bg-white/5 text-white cursor-pointer h-auto border-none ring-0 shadow-none"
-        >
+        <Button className="flex-1 shrink gap-2.5 rounded-lg p-3.5 hover:bg-white/10 bg-white/5 text-white cursor-pointer h-auto border-none ring-0 shadow-none">
           Sign In
           <svg
             width="23"
@@ -48,10 +44,7 @@ const SocialSignUp = () => {
           </svg>
         </Button>
 
-        <Button
-          onClick={() => signIn("github")}
-          className="flex-1 shrink gap-2.5 rounded-lg p-3.5 text-white hover:bg-white/10 bg-white/5 cursor-pointer h-auto border-none ring-0 shadow-none"
-        >
+        <Button className="flex-1 shrink gap-2.5 rounded-lg p-3.5 text-white hover:bg-white/10 bg-white/5 cursor-pointer h-auto border-none ring-0 shadow-none">
           Sign In
           <svg
             width="22"

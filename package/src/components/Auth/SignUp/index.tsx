@@ -1,44 +1,11 @@
 "use client";
-import Link from "next/link";
-import { useRouter } from "next/navigation";
-import toast from "react-hot-toast";
 import SocialSignUp from "../SocialSignUp";
 import Logo from "@/components/Layout/Header/Logo";
-import { useState } from "react";
-import Loader from "@/components/Common/Loader";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 const SignUp = () => {
-  const router = useRouter();
-  const [loading, setLoading] = useState(false);
-
-  const handleSubmit = (e: any) => {
-    e.preventDefault();
-
-    setLoading(true);
-    const data = new FormData(e.currentTarget);
-    const value = Object.fromEntries(data.entries());
-    const finalData = { ...value };
-
-    fetch("/api/register", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(finalData),
-    })
-      .then((res) => res.json())
-      .then((data) => {
-        toast.success("Successfully registered");
-        setLoading(false);
-        router.push("/signin");
-      })
-      .catch((err) => {
-        toast.error(err.message);
-        setLoading(false);
-      });
-  };
 
   return (
     <>
@@ -51,7 +18,7 @@ const SignUp = () => {
           OR
         </span>
       </span>
-      <form onSubmit={handleSubmit}>
+      <form>
         <div className="mb-[22px]">
           <Input
             type="text"
@@ -81,10 +48,9 @@ const SignUp = () => {
         </div>
         <div className="mb-9">
           <Button
-            type="submit"
             className="flex w-full items-center text-lg font-medium justify-center rounded-md bg-primary px-5 py-6 text-background transition duration-300 ease-in-out hover:bg-transparent hover:text-primary border-primary border "
           >
-            Sign Up {loading && <Loader />}
+            Sign Up
           </Button>
         </div>
       </form>
